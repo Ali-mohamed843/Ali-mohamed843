@@ -13,4 +13,4 @@ Fullstack developer from Cairo · 1 year shipping production apps at Bee Interac
 Next.js · React · React Native (Expo) · NestJS · Node · TypeScript · Python · FastAPI · PostgreSQL · MySQL · Redis · Docker
 
 ### Find me
-[Portfolio](https://ali-mohamed-elsayed.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ali-mohamed-1301ab367) · [X](https://x.com/alimohamed_AI) · alimohamedelsayed15@gmail.com
+[Portfolio](https://ali-mohamed-elsayed.vercel.app) · [LinkedIn](https://www.linkedin.com/in/alimohamedelsayed) · [X](https://x.com/alimohamed_AI) · alimohamedelsayed15@gmail.com
